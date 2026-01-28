@@ -1,0 +1,5 @@
+{
+  "name": "FlashVerify Web",
+  "description": "A high-fidelity simulation and visualization of flash storage capacity verification. Detects fake USB drives using simulated low-level algorithms and verifies results with AI-powered reporting.",
+  "requestFramePermissions": []
+}
